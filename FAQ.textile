@@ -1,6 +1,6 @@
 h2. General FAQs
 
-* "What are the goals of this project?":#goals
+* "What are the goals of this project?":#goal
 * "What Windows versions are currently supported?":#win_ver
 * "Why can't I just download a binary Ruby distribution from the main ruby-lang site?":#mri_binary
 * "How should my Ruby app discover if it's running on Windows?":#win_platform
@@ -47,7 +47,7 @@ h2. Development and Contributing FAQs
 
 h3=. General
 
-h4. <a name="goals">Q:</a> What are the goals of this project?  Why does this project exist?
+h4. <a name="goal">Q:</a> What are the goals of this project?  Why does this project exist?
 
 *A:* The RubyInstaller project aims to provide developers working on Windows systems with a quick and easy way to begin developing with Ruby using an MRI-based (Matz's Ruby Implementation) environment while enabling enhancements through Ruby's standard RubyGems packaging system.
 
