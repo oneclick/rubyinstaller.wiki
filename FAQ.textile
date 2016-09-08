@@ -112,8 +112,7 @@ c:\>rubyinstaller.exe /verysilent /dir="d:\rubyABC" /tasks="assocfiles,modpath"
 
 h4. <a name="pik">Q:</a> If I install both versions, is there some graceful way of selecting which version is active at a given time (e.g., which ruby.exe is invoked, which irb.bat is called, etc.)?
 
-*A:* "Pik":http://github.com/vertiginous/pik/tree/master used to be recommended for this, but it's no longer maintained.
-"Uru":https://bitbucket.org/jonforums/uru is the current recommendation.
+*A:* "Pik":http://github.com/vertiginous/pik/tree/master used to be recommended for this, but it's no longer maintained. "Uru":https://bitbucket.org/jonforums/uru is the current recommendation.
 
 h4. <a name="small_install">Q:</a> Why are the installers so small?
 
