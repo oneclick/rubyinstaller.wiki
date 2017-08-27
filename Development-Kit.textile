@@ -1,3 +1,5 @@
+*Attention:* The following description is valid for RubyInstaller-2.3 and older. Starting with RubyInstaller-2.4 we use "MSYS2":http://msys2.org as our Development Kit. See also the "RubyInstaller-2.4 announcement":https://rubyinstaller.org/2017/05/25/rubyinstaller-2.4.1-1-released.html .
+
 h3. DevKit Overview
 
 The DevKit is a toolkit that makes it easy to build and use native C/C++ extensions such as RDiscount and RedCloth for Ruby on Windows.
