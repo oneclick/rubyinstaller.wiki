@@ -16,4 +16,4 @@ h3. Other editors
 
 Here is a "list of editors":http://spreadsheets.google.com/ccc?key=0Al_hzYODcgxwdG9tUFhqcVVoUDVaLTlqT2YtNjV1N0E&hl=en look for windows compatible, and have fun!
 
-More are listed "here":http://stackoverflow.com/questions/1013270/developing-in-ruby-on-windows and "here":http://ifakedit.com/log/2006/01/17/best-ideeditor-for-ruby-on-rails
+More are listed "here":http://stackoverflow.com/questions/1013270/developing-in-ruby-on-windows 
