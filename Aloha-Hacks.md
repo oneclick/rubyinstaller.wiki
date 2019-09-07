@@ -1,4 +1,0 @@
-<a href="/" class="uni-navbar-logo-link w-inline-block w--current"><img src="https://assets.website-files.com/5cc19611198b8d7bdfc5fcfb/5d0fb9656003e441075e8fab_UPDATED%20finsweet%20header%20logo.svg" alt="" class="uni-navbar-logo-img"></a>``
-<div> 
-<div/>
-``<img src="https://assets.website-files.com/5cc19611198b8d7bdfc5fcfb/5d42f1f89da88903927293df_Sunset-MASK2--summer-update%20(1).png" srcset="https://assets.website-files.com/5cc19611198b8d7bdfc5fcfb/5d42f1f89da88903927293df_Sunset-MASK2--summer-update%20(1)-p-500.png 500w, https://assets.website-files.com/5cc19611198b8d7bdfc5fcfb/5d42f1f89da88903927293df_Sunset-MASK2--summer-update%20(1).png 1697w" sizes="(max-width: 479px) 90vw, (max-width: 991px) 61vw, 60vw" alt="" class="uni-sunset-image-behind">``
