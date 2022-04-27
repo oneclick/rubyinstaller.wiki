@@ -38,7 +38,7 @@ The DevKit is currently available for download as a self-extracting archive and 
 •	A Ruby installation from RubyInstaller. This is important as it will not work with any other version of Ruby (e.g. old One-Click) <br>
 •	NOTE: The path to your <RUBY_INSTALL_DIR> must not contain any whitespaces (like in “C:\Program Files\Ruby193”). This is very important because whitespaces in the path to your ruby installation will cause certain error messages as soon as you try to install gems which require the DevKit. <br>
 •	NOTE: for the legacy RubyInstaller v1.8.6 use the DevKit-3.4.5 available at our archive downloads page. For RubyInstaller versions 1.8.7, 1.9.2, and 1.9.3 use the DevKit 4.5.2 from our main downloads page. <br>
-###Installation Instructions
+### Installation Instructions
 •	While installation is (in general) simple, please ensure you carefully follow each step below. <br>
 
 1. Preparation
