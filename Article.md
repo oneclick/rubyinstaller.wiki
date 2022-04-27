@@ -1,8 +1,8 @@
 */ why
 gem 'jekyll', '~> 4.2', '>= 4.2.2'
 
-// Above this comment is the previous article
-// I did not have ample time for formatting. If you have the time please edit the article the match the one in the original article
+// Above this comment is the previous article <br>
+// I did not have ample time for formatting. If you have the time please edit the article the match the one in the original article<br>
 // Below this comment is the copy and paste from https://web.archive.org/web/20200708053322/https://github.com/oneclick/rubyinstaller/wiki/Development-Kit
 
 
@@ -34,12 +34,12 @@ We use the DevKit internally for the RubyInstaller project. The DevKit is used t
 The DevKit is currently available for download as a self-extracting archive and a Windows installer is in development.
 
 ### Requirements
-•	Windows XP or greater (32 or 64-bit).
-•	A Ruby installation from RubyInstaller. This is important as it will not work with any other version of Ruby (e.g. old One-Click)
-•	NOTE: The path to your <RUBY_INSTALL_DIR> must not contain any whitespaces (like in “C:\Program Files\Ruby193”). This is very important because whitespaces in the path to your ruby installation will cause certain error messages as soon as you try to install gems which require the DevKit.
-•	NOTE: for the legacy RubyInstaller v1.8.6 use the DevKit-3.4.5 available at our archive downloads page. For RubyInstaller versions 1.8.7, 1.9.2, and 1.9.3 use the DevKit 4.5.2 from our main downloads page.
+•	Windows XP or greater (32 or 64-bit). <br>
+•	A Ruby installation from RubyInstaller. This is important as it will not work with any other version of Ruby (e.g. old One-Click) <br>
+•	NOTE: The path to your <RUBY_INSTALL_DIR> must not contain any whitespaces (like in “C:\Program Files\Ruby193”). This is very important because whitespaces in the path to your ruby installation will cause certain error messages as soon as you try to install gems which require the DevKit. <br>
+•	NOTE: for the legacy RubyInstaller v1.8.6 use the DevKit-3.4.5 available at our archive downloads page. For RubyInstaller versions 1.8.7, 1.9.2, and 1.9.3 use the DevKit 4.5.2 from our main downloads page. <br>
 ###Installation Instructions
-•	While installation is (in general) simple, please ensure you carefully follow each step below.
+•	While installation is (in general) simple, please ensure you carefully follow each step below. <br>
 
 1. Preparation
 If you previously installed the legacy DevKit devkit-3.4.5r3-20091110.7z, its artifacts were extracted into each Ruby installation and need to be manually removed. Remove the gcc.bat, make.bat, and sh.bat stub batch files in <RUBY_INSTALL_DIR>\bin and the <RUBY_INSTALL_DIR>\devkit subdirectory for each Ruby installation using the legacy DevKit.
@@ -77,6 +77,7 @@ As the DevKit is a fundamental part of the RubyInstaller build recipes, you can 
 1.	git clone https://github.com/oneclick/rubyinstaller.git
 2.	cd rubyinstaller
 3.	rake devkit sfx=1
+
 Then look in subdirectory, “pkg” for your newly built DevKit.
 
 ### Next Steps
