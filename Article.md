@@ -6,25 +6,25 @@ gem 'jekyll', '~> 4.2', '>= 4.2.2'
 // Below this comment is the copy and paste from https://web.archive.org/web/20200708053322/https://github.com/oneclick/rubyinstaller/wiki/Development-Kit
 
 
-#Development Kit
+# Development Kit
 Luis Lavena edited this page on May 23, 2018 · 93 revisions
 ##Attention
 The following description is valid for RubyInstaller-2.3 and older. Starting with RubyInstaller-2.4 we use MSYS2 as our Development Kit. See also the RubyInstaller-2.4 announcement .
 
-###DevKit Overview
+### DevKit Overview
 The DevKit is a toolkit that makes it easy to build and use native C/C++ extensions such as RDiscount and RedCloth for Ruby on Windows. It is used for RubyInstaller-2.0 to 2.3. It doesn’t work with RubyInstaller-2.4 or newer!
 
 Simply download, double-click, choose an installation directory, run the Ruby install helper script, possibly tweak a config.yml file for your system specifics, and you’re ready to start using native Ruby extensions.
 
-###Quick start
+### Quick start
 Download it, run it to extract it somewhere (permanent). Then cd to it, run ruby dk.rb init and ruby dk.rb install to bind it to ruby installations in your path.
 
-###Questions
+### Questions
 Questions from the end user: I downloaded DevKit as exe file, unpacked it. Should I place it to some permanent location and then run installation scripts or I can simply run installation script and then delete the unpacked DevKit folder (in a second case I assume that this script injects DevKit into Ruby installation in some way)? – the answer to this question should be placed in first lines of installation guide as it is very important.
 
 Answer: The file should be in its permanent location before running “ruby dk.rb init”.
 
-###DevKit Background
+### DevKit Background
 One of the challenges many Ruby on Windows users have is how to easily use native RubyGems from the community such as the rdiscount or curb gems. In many cases this isn’t a problem because the extension author has provided a binary gem compatible with the users Ruby environment. In other cases, only the extension source code is available in the gem and the user is expected to have a “sane” environment installed and configured in order to build and use the native gem. A “sane” environment typically means a system with make, gcc, sh and similar *nix build tools installed.
 
 This expectation of a “sane” build environment is not always true for Windows users and is the primary reason why the DevKit was created. The DevKit, based upon MSYS and MinGW components, is an easy-to-install and easy-to-use solution for quickly setting up a “sane” build environment, enabling you to use most native RubyGems developed by the Ruby community.
@@ -33,7 +33,7 @@ We use the DevKit internally for the RubyInstaller project. The DevKit is used t
 
 The DevKit is currently available for download as a self-extracting archive and a Windows installer is in development.
 
-###Requirements
+### Requirements
 •	Windows XP or greater (32 or 64-bit).
 •	A Ruby installation from RubyInstaller. This is important as it will not work with any other version of Ruby (e.g. old One-Click)
 •	NOTE: The path to your <RUBY_INSTALL_DIR> must not contain any whitespaces (like in “C:\Program Files\Ruby193”). This is very important because whitespaces in the path to your ruby installation will cause certain error messages as soon as you try to install gems which require the DevKit.
@@ -60,7 +60,7 @@ If you previously installed one of the legacy self-extracting DevKit’s, follow
 Troubleshooting
 Please refer to Troubleshooting for known issues or RubyInstaller Google Group for further help.
 
-Example Native RubyGem Installations using the DevKit
+### Example Native RubyGem Installations using the DevKit
 Once you’ve installed the DevKit you’ll discover there are but a few different types of native installation scenarios to deal with.
 
 The Typical Install Scenario – most of the native RubyGems you’re likely to encounter can be installed by running something similar to gem install bson_ext --platform=ruby. It’s crucial that you include the --platform=ruby option to force RubyGems to build the native gem rather than potentially installing an incorrect binary gem.
@@ -71,7 +71,7 @@ To access all of the MSYS/MinGW tools from a Command Prompt shell, run the devki
 
 Alternatively, you can load the DevKit Environment programmatically using require "devkit".
 
-Building the DevKit
+### Building the DevKit
 As the DevKit is a fundamental part of the RubyInstaller build recipes, you can always build your own DevKit by simply:
 
 1.	git clone https://github.com/oneclick/rubyinstaller.git
@@ -79,7 +79,7 @@ As the DevKit is a fundamental part of the RubyInstaller build recipes, you can 
 3.	rake devkit sfx=1
 Then look in subdirectory, “pkg” for your newly built DevKit.
 
-Next Steps
+### Next Steps
 Now that you’ve installed the DevKit, you should be able to use many of the native C RubyGems without problems.
 
 However, some extensions may require additional header and library files to also be installed, and still other extensions may need additional work done by the authors in order to get them to compile with the MSys/MinGW based DevKit. If you have problems, please drop us a line at our RubyInstaller Google Group
