@@ -8,7 +8,7 @@ gem 'jekyll', '~> 4.2', '>= 4.2.2'
 
 # Development Kit
 Luis Lavena edited this page on May 23, 2018 · 93 revisions
-##Attention
+## Attention
 The following description is valid for RubyInstaller-2.3 and older. Starting with RubyInstaller-2.4 we use MSYS2 as our Development Kit. See also the RubyInstaller-2.4 announcement .
 
 ### DevKit Overview
