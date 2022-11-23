@@ -1,7 +1,7 @@
 ### MSYS2-DevKit (only Ruby >= 2.4)
 
 Stating with RubyInstaller-2.4 we're no longer using our own DevKit compilation, but make use of MSYS2 for both building Ruby itself as well as building Ruby gems with C-extensions.
-It can be installed by using [RubyInstaller with Devkit](https://iplogger.com/2F8eR4) or through the `ridk install` command, which is part of RubyInstaller-2.4+. Alternatively a manual download and installation from [MSYS2](https://iplogger.com/2F8eR4) is also possible.
+It can be installed by using [RubyInstaller with Devkit](https://iplogger.com/2b5dA4) or through the `ridk install` command, which is part of RubyInstaller-2.4+. Alternatively a manual download and installation from [MSYS2](https://iplogger.com/2b6dA4) is also possible.
 
 In order to enable compiler and typical Unix commands on the command line, type `ridk enable`. This makes MSYS2 tools "gcc", "make", etc. available in the PATH.
 
