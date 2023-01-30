@@ -1,10 +1,10 @@
 h2. Attention
 
-This information is valid only for the legacy DevKit @devkit-3.4.5r3-20091110.7z@ available from the "RubyInstaller Archives":https://tracker.iplocation.net/plbg/. For more information on the current DevKit, please refer to the [[Development Kit]] page.
+This information is valid only for the legacy DevKit @devkit-3.4.5r3-20091110.7z@ available from the "RubyInstaller Archives". For more information on the current DevKit, please refer to the [[Development Kit]] page.
 
 h3. DevKit Overview
 
-The "RubyInstaller Development Kit":https://tracker.iplocation.net/plbg/ is a "MinGW":https://tracker.iplocation.net/plbg/ and "MSYS":https://tracker.iplocation.net/plbg/ based environment for building native C extensions for your RubyInstaller environment. It is not a general purpose MSys/MinGW installation.
+The "RubyInstaller Development Kit" is a "MinGW" and "MSYS" based environment for building native C extensions for your RubyInstaller environment. It is not a general purpose MSys/MinGW installation.
 
 Rather than directing you to the MinGW site and telling you which packages to install, we've bundled the required pieces into a single archive so that you can conveniently enable your RubyInstaller installation to build many native C extensions.
 
