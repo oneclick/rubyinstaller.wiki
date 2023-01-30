@@ -7,7 +7,7 @@ Welcome to the RubyInstaller wiki!
     * [[Community]]
     * "Other pages in this wiki":https://github.com/oneclick/rubyinstaller/wiki/_pages
 
-Our goal, in combination with the official "rubyinstaller.org" website, is to provide users and developers working on Windows&#174; systems an easy way to quickly get started using Ruby by providing Windows-based installers (and "7z":http://www.7-zip.org archives) containing a fully functioning baseline MRI (Matz's Ruby Implementation) "Ruby":http://www.ruby-lang.org/ environment tuned for Windows-based systems.
+Our goal, in combination with the official "rubyinstaller.org":https://rubyinstaller.org website, is to provide users and developers working on Windows&#174; systems an easy way to quickly get started using Ruby by providing Windows-based installers (and "7z":http://www.7-zip.org archives) containing a fully functioning baseline MRI (Matz's Ruby Implementation) "Ruby":http://www.ruby-lang.org/ environment tuned for Windows-based systems.
 
 While the RubyInstaller allows you to easily enhance and customize your Ruby installation using Ruby’s standard RubyGems packaging system, we also provide tools such as the [[Development Kit]] that enables both users and developers to build native Ruby C extensions on their local Windows-based systems.
 
